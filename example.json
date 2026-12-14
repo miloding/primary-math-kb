@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "demo-1",
+      "root": "demo-1",
+      "page": 1,
+      "image": "diagram-1",
+      "image_ok": true,
+      "has_text": true,
+      "has_answer": true,
+      "has_tag": true
+    },
+    {
+      "id": "demo-2",
+      "root": "demo-1",
+      "parent": "demo-1",
+      "page": 2,
+      "image": "diagram-2",
+      "image_ok": true,
+      "has_text": true,
+      "has_answer": true,
+      "has_tag": true,
+      "contexts": [
+        "shared-1"
+      ],
+      "fallback": true
+    }
+  ],
+  "contexts": {
+    "shared-1": true
+  },
+  "reviews": {
+    "demo-2": {
+      "decision": "C",
+      "evidence": "第二页需要第一页的自编车票表。",
+      "needs": "保留表格和数量单位。"
+    }
+  }
+}
